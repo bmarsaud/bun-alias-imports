@@ -1,0 +1,15 @@
+{
+  "name": "@bun-alias-import/frontend",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@bun-alias-import/backend": "link:@bun-alias-import/backend"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
